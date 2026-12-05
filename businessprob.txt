@@ -1,0 +1,42 @@
+Imagine that you are working as a Data Analyst for a retail consulting company.
+
+Your manager wants to understand how five major UK supermarkets compare in terms of product pricing, own-brand strategies and branded-product spending.
+
+The company has collected supermarket product information, but the raw information is difficult to compare.
+
+You are asked to transform this information into a Power BI dashboard.
+The business problem
+The business wants answers to these questions:
+1. Which supermarket has the highest and lowest average product prices?
+2. Which product categories have the highest average unit prices?
+3. How do branded and own-brand product ranges differ between supermarkets?
+4. Which supermarket has the highest displayed branded-product spend?
+5. How does pricing vary across different product categories?
+6. Which supermarkets appear more competitive in particular product categories?
+Your analytical approach
+End-to-end data analytics workflow
+1. Data collection
+   Collect supermarket product information, including product names, prices, supermarket names, product categories and brand types.
+2. Data cleaning
+   Check missing values, duplicate products, inconsistent supermarket names, category labels and price formats.
+3. Data transformation
+   Prepare consistent fields and create appropriate measures for average prices, branded products and spending comparisons.
+4. Data modelling
+   Organise the data so that supermarket, product, category and brand information can be analysed correctly.
+5. Data analysis
+   Compare prices, categories, supermarket performance and branded versus own-brand distributions.
+6. Data visualisation
+   Build KPI cards, bar charts, stacked columns and pie charts in Power BI.
+7. Business insights
+   Present findings in a dashboard that supports retail pricing comparisons and commercial decisions.
+
+What business decisions could this dashboard support?
+Business department	Potential use
+Pricing team	Benchmark competitor prices
+Category management	Identify higher-priced categories
+Marketing	Understand brand positioning
+Procurement	Review product assortment
+Commercial management	Monitor pricing competitiveness
+Senior management	Make data-informed retail decisions
+
+These are potential applications of the analysis, not evidence that a supermarket actually changed its strategy because of your dashboard.
